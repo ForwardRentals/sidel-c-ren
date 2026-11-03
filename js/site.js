@@ -41,7 +41,7 @@ if(spyEls.length){
 const stog=document.getElementById('searchtoggle'),smodal=document.getElementById('searchmodal'),sinput=document.getElementById('searchinput'),sresults=document.getElementById('searchresults'),sclose=document.getElementById('searchclose');
 let searchIdx=null,searchIdxPromise=null,searchSel=-1;
 function loadSearchIndex(){
-  if(!searchIdxPromise)searchIdxPromise=fetch('search-index.json').then(r=>r.json()).then(d=>searchIdx=d).catch(()=>searchIdx=[]);
+  if(!searchIdxPromise)searchIdxPromise=fetch('/search-index.json').then(r=>r.json()).then(d=>searchIdx=d).catch(()=>searchIdx=[]);
   return searchIdxPromise;
 }
 function escHtml(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
@@ -57,7 +57,7 @@ function renderResults(q){
     ).slice(0,12);
   }
   if(!matches.length){sresults.innerHTML='<div class="searchempty">No matches for “'+escHtml(q)+'”. Try a different term.</div>';return;}
-  sresults.innerHTML=matches.map(m=>'<a href="'+m.url+'"><div class="sc">'+escHtml(m.category)+'</div><div class="st">'+escHtml(m.title)+'</div><div class="sd">'+escHtml(m.desc)+'</div></a>').join('');
+  sresults.innerHTML=matches.map(m=>'<a href="/'+m.url+'"><div class="sc">'+escHtml(m.category)+'</div><div class="st">'+escHtml(m.title)+'</div><div class="sd">'+escHtml(m.desc)+'</div></a>').join('');
 }
 function openSearch(){
   if(!smodal)return;
