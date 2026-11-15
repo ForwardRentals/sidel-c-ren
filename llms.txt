@@ -38,6 +38,7 @@ Performance figures on this site are engineered targets. Sidel CREN does not quo
 ## Blog
 
 - [Blog](https://sidelcren.com/blog.html): Plain answers to waste heat recovery questions: boiler stack loss, condensing economizers, data center heat reuse, waste heat to power.
+- [What is a phase change material thermal battery?](https://sidelcren.com/phase-change-material-thermal-battery.html): How PCM thermal batteries store heat as latent heat, where they fit in a plant, and the limits to check first.
 - [How to reduce cooling tower water loss and energy use](https://sidelcren.com/cooling-tower-water-loss-and-energy-use.html): Cooling towers lose water through evaporation, blowdown and drift. How to cut it with better cycles of concentration, and why a lower heat load helps most.
 - [Baghouse vs. ESP vs. rotary particulate collector](https://sidelcren.com/baghouse-vs-esp-vs-rotary-particulate-collector.html): How each particulate collector works, where each struggles, and the questions that decide the right choice.
 - [How sugar mills can cut energy use](https://sidelcren.com/sugar-mill-energy-use-reduction.html): Steam on cane, where sugar mill steam goes, and where mills find savings so bagasse becomes surplus power.
